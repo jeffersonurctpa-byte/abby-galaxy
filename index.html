@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tú y yo, infinitos 🌌</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="stars"></div>
+    <div class="shooting-star star-one"></div>
+<div class="shooting-star star-two"></div>
+<div class="shooting-star star-three"></div>
+
+    <header>
+        <div class="logo">∞ Tú y yo, infinitos</div>
+  
+</div>
+    </header>
+
+    <main>
+
+        <section class="hero">
+
+            <p class="subtitle">UN UNIVERSO CREADO PARA TI</p>
+
+            <h1>
+                Tú y yo,
+                <span>infinitos.</span>
+            </h1>
+
+            <p class="description">
+                Entre millones de estrellas,
+                mi lugar favorito siempre será a tu lado.
+                
+            </p>
+            <div class="solar-system">
+    <div class="orbit orbit-one"></div>
+    <div class="orbit orbit-two"></div>
+
+    <div class="main-planet">
+        <span>♡</span>
+    </div>
+
+    <div class="moon"></div>
+</div>
+
+
+
+            <button class="explore" id="explore">
+                ✨ Explora tu galaxia
+            </button>
+
+        </section>
+
+        <section class="planets">
+
+            <button class="planet" data-message="Abigail, este planeta lleva tu nombre porque eres única en mi universo. 💗">
+                <span class="planet-icon">🪐</span>
+                <span>Tu planeta</span>
+            </button>
+
+            <button class="planet" data-message="Aquí encontrarás pequeñas cartas que nacen de mi corazón. 💌">
+                <span class="planet-icon">💌</span>
+                <span>Cartas estelares</span>
+            </button>
+
+            <button class="planet" data-message="Cada recuerdo nuestro es una estrella que quiero conservar. 📸">
+                <span class="planet-icon">📸</span>
+                <span>Nuestros recuerdos</span>
+            </button>
+
+            <button class="planet" data-message="Esta galaxia representa nuestra historia y todo lo bonito que compartimos. ❤️">
+                <span class="planet-icon">💗</span>
+                <span>Nuestro universo</span>
+            </button>
+
+        </section>
+
+        <div class="message-box" id="messageBox">
+            <p id="messageText">
+                Selecciona un planeta para descubrir su secreto.
+            </p>
+        </div>
+
+    </main>
+    <div class="modal" id="planetModal">
+    <div class="modal-content">
+        <button class="close-modal" id="closeModal">×</button>
+
+        <div class="modal-icon" id="modalIcon">🪐</div>
+
+        <h2 id="modalTitle">Nuestro planeta</h2>
+
+        <p id="modalDescription">
+            Un pequeño universo para ti.
+        </p>
+        <div class="abigail-planet" id="abigailPlanet" hidden>
+    <div class="abigail-orbit">
+        <div class="planet-sparkles">
+    <span>✦</span>
+    <span>✧</span>
+    <span>✦</span>
+    <span>✧</span>
+    <span>✦</span>
+    <span>✧</span>
+</div>
+        <div class="abigail-core">
+    <span class="planet-heart">♡</span>
+    <span class="planet-name">Abigail</span>
+</div>
+        <span class="orbit-star">✦</span>
+    </div>
+
+    <h3>El planeta Abigail</h3>
+    <p class="planet-subtitle">La estrella más especial de mi universo.</p>
+
+    <div class="planet-message">
+        <p>
+            En un universo lleno de estrellas,
+            existe un planeta que siempre será especial para mí.
+            Tiene tu nombre, Abigail. ♡
+        </p>
+    </div>
+
+    <div class="planet-details">
+        <span>✨ Única en su universo</span>
+        <span>💗 Hecha de momentos bonitos</span>
+        <span>🌌 Mi lugar favorito</span>
+    </div>
+    <button class="secret-button" id="secretButton">
+    ✨ Descubrir secreto
+</button>
+
+<div class="secret-message" id="secretMessage" hidden>
+    <span>💌</span>
+    <p>
+        Si pudiera volver al día en que te conocí,
+        volvería a elegir conocerte.
+        Porque algunas coincidencias se convierten
+        en los recuerdos más bonitos. ♡
+    </p>
+    <small>Un secreto de tu bb .</small>
+</div>
+</div>
+<button class="open-letter" id="openLetter" hidden>
+    💌 Abrir mi carta
+</button>
+
+<div class="letter-paper" id="letterPaper" hidden>
+    <h3>Para Abigail ♡</h3>
+
+    <p>
+        Si pudiera elegir entre millones de estrellas,
+        siempre buscaría aquella que me recuerda a ti.
+        Gracias por formar parte de mi universo.
+    </p>
+
+    <span>Con cariño, tu bb</span>
+</div>
+<div class="memories-gallery" id="memoriesGallery" hidden>
+
+    <h3>Nuestros pequeños infinitos ♡</h3>
+
+    <p class="gallery-subtitle">
+        Momentos que quiero guardar para siempre.
+    </p>
+
+    <div class="photo-grid">
+
+        <div class="polaroid">
+            <img src="imagenes/recuerdo1.jpeg" alt="Nuestro recuerdo 1">
+            <p>Un momento especial ♡</p>
+        </div>
+
+        <div class="polaroid">
+            <img src="imagenes/recuerdo2.jpeg" alt="Nuestro recuerdo 2">
+            <p>De mis días favoritos ✨</p>
+        </div>
+
+        <div class="polaroid">
+            <img src="imagenes/recuerdo3.jpeg" alt="Nuestro recuerdo 3">
+            <p>Siempre en mi memoria 💗</p>
+        </div>
+
+    </div>
+
+</div>
+<div class="timeline" id="ourTimeline" hidden>
+
+    <h3>Nuestra pequeña historia ♡</h3>
+
+    <p class="timeline-intro">
+        Cada estrella representa un momento que quiero recordar.
+    </p>
+
+    <div class="timeline-item">
+        <div class="timeline-dot">♡</div>
+        <div class="timeline-card">
+            <span>23 MARZO 2026</span>
+            <h4>El comienzo</h4>
+            <p>El día que nuestros caminos se cruzaron.</p>
+        </div>
+    </div>
+
+    <div class="timeline-item">
+        <div class="timeline-dot">✨</div>
+        <div class="timeline-card">
+            <span>7 ABRIL 2026</span>
+            <h4>Una nueva historia</h4>
+            <p>El día que comenzamos a hablar y conocernos más.</p>
+        </div>
+    </div>
+
+    <div class="timeline-item">
+        <div class="timeline-dot">🎂</div>
+        <div class="timeline-card">
+            <span>1 diciembre</span>
+            <h4>Un día especial</h4>
+            <p>Nuestro dia.</p>
+        </div>
+    </div>
+
+    <div class="timeline-item">
+        <div class="timeline-dot">💗</div>
+        <div class="timeline-card">
+            <span>HOY</span>
+            <h4>Continuará...</h4>
+            <p>Porque todavía quedan muchísimas estrellas por descubrir.</p>
+        </div>
+    </div>
+
+</div>
+        <p class="modal-footer">
+            Con amor, de tu bb ♡
+        </p>
+    </div>
+</div>
+
+    <footer>
+        Hecho con amor, para Abigail. ♡
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
